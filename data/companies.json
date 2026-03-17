@@ -1,0 +1,10 @@
+[
+  {
+    "id": "default",
+    "name": "Hauptfirma",
+    "dbPrefix": "nexgen_",
+    "created": "2026-03-17",
+    "createdAt": "2026-03-17T19:30:52.528Z",
+    "updatedAt": "2026-03-17T19:30:52.528Z"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "Meine Firma GmbH",
+  "address": "Firmenstraße 1",
+  "zip": "1010",
+  "city": "Wien",
+  "email": "office@firma.at",
+  "phone": "+43 1 234 56 78",
+  "website": "www.firma.at",
+  "uid": "",
+  "fn": "",
+  "court": "",
+  "bankName": "",
+  "iban": "",
+  "bic": "",
+  "owner": "",
+  "logoUrl": "",
+  "aiApiKey": "",
+  "aiProvider": "google",
+  "aiModel": "gemini-2.5-flash-lite"
+}

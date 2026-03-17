@@ -1,0 +1,22 @@
+{
+  "invoice_incoming": {
+    "prefix": "ER",
+    "current": 0,
+    "year": 2026
+  },
+  "invoice_outgoing": {
+    "prefix": "AR",
+    "current": 0,
+    "year": 2026
+  },
+  "offer": {
+    "prefix": "AN",
+    "current": 0,
+    "year": 2026
+  },
+  "order": {
+    "prefix": "AU",
+    "current": 0,
+    "year": 2026
+  }
+}

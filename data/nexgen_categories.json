@@ -1,0 +1,62 @@
+[
+  {
+    "id": "346a0705-710d-4b39-9195-85d82a0dc76e",
+    "name": "Sonstiges",
+    "createdAt": "2026-03-17T19:30:52.529Z",
+    "updatedAt": "2026-03-17T19:30:52.529Z"
+  },
+  {
+    "id": "e0ef8178-8fee-4a70-b303-11648052d22f",
+    "name": "Material",
+    "createdAt": "2026-03-17T19:30:52.529Z",
+    "updatedAt": "2026-03-17T19:30:52.529Z"
+  },
+  {
+    "id": "8e159770-57d6-4679-ad16-bdbcf29642c7",
+    "name": "Dienstleistung",
+    "createdAt": "2026-03-17T19:30:52.529Z",
+    "updatedAt": "2026-03-17T19:30:52.529Z"
+  },
+  {
+    "id": "e89c5806-10b0-46d2-a4af-954d91e1ad74",
+    "name": "Miete",
+    "createdAt": "2026-03-17T19:30:52.529Z",
+    "updatedAt": "2026-03-17T19:30:52.529Z"
+  },
+  {
+    "id": "d6155b4e-eaba-4c0f-813b-41f9a08ea085",
+    "name": "KFZ-Kosten",
+    "createdAt": "2026-03-17T19:30:52.529Z",
+    "updatedAt": "2026-03-17T19:30:52.529Z"
+  },
+  {
+    "id": "49d74a83-129d-4549-8d9b-c12586ee6d5c",
+    "name": "Büromaterial",
+    "createdAt": "2026-03-17T19:30:52.529Z",
+    "updatedAt": "2026-03-17T19:30:52.529Z"
+  },
+  {
+    "id": "7da023af-a0fe-4d2b-aa30-785b8e33afe8",
+    "name": "Werbung",
+    "createdAt": "2026-03-17T19:30:52.529Z",
+    "updatedAt": "2026-03-17T19:30:52.529Z"
+  },
+  {
+    "id": "84c25bbc-7a37-41cb-bb4d-ddf44c5a8a66",
+    "name": "Telefon & Internet",
+    "createdAt": "2026-03-17T19:30:52.529Z",
+    "updatedAt": "2026-03-17T19:30:52.529Z"
+  },
+  {
+    "id": "f26c510d-70ec-40d2-9f6e-5663ca3f013a",
+    "name": "Versicherung",
+    "createdAt": "2026-03-17T19:30:52.529Z",
+    "updatedAt": "2026-03-17T19:30:52.529Z"
+  },
+  {
+    "id": "f958509d-2266-4b8b-9dc1-0dc27ee1ab74",
+    "name": "Verpflegung / Repräsentation",
+    "createdAt": "2026-03-17T19:30:52.530Z",
+    "updatedAt": "2026-03-17T19:30:52.530Z"
+  }
+]

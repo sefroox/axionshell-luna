@@ -1,0 +1,8 @@
+node_modules
+npm-debug.log
+data
+uploads
+.wwebjs_auth
+.env.local
+*.log
+.DS_Store

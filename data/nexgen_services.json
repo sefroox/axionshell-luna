@@ -1,0 +1,32 @@
+[
+  {
+    "id": "d835514e-d4f2-4c84-8439-4bd4b27e5665",
+    "title": "Regiestunde Facharbeiter",
+    "description": "Facharbeiter inkl. Werkzeug",
+    "unitPrice": 65,
+    "unitType": "hours",
+    "taxRate": 20,
+    "createdAt": "2026-03-17T19:30:52.530Z",
+    "updatedAt": "2026-03-17T19:30:52.530Z"
+  },
+  {
+    "id": "bdf83733-66af-4871-b945-32bba523a853",
+    "title": "Regiestunde Helfer",
+    "description": "Bauhelfer",
+    "unitPrice": 45,
+    "unitType": "hours",
+    "taxRate": 20,
+    "createdAt": "2026-03-17T19:30:52.530Z",
+    "updatedAt": "2026-03-17T19:30:52.530Z"
+  },
+  {
+    "id": "90ad8d81-d079-4548-9451-42550849e69f",
+    "title": "Anfahrtspauschale",
+    "description": "Zone 1",
+    "unitPrice": 55,
+    "unitType": "flat",
+    "taxRate": 20,
+    "createdAt": "2026-03-17T19:30:52.530Z",
+    "updatedAt": "2026-03-17T19:30:52.530Z"
+  }
+]
